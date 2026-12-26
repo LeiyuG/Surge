@@ -5,6 +5,6 @@ DOMAIN-SUFFIX,bitunix.com
 DOMAIN-KEYWORD,bitunix
 
 # Additional endpoints
-DOMAIN,proj-xtrace-8715f241976e6d4aa882a15e57cc671-ap-northeast-1.ap-northeast-1.log.aliyuncs.com,extended-matching
+DOMAIN,proj-xtrace-8715f241976e6d4aa882a15e57cc671-ap-northeast-1.ap-northeast-1.log.aliyuncs.com
 DOMAIN,bitunix-public.oss-ap-northeast-1.aliyuncs.com
 DOMAIN,sensors-data-upload.zouliangbu.com
